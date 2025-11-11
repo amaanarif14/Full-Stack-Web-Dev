@@ -48,10 +48,10 @@ This repository contains all coursework, assignments, practice projects, and min
 
 ## 🧑‍💻 Maintainer
 
-**Rohan Soni**  
+**Amaan Arif**  
 B.Tech CSE  
 SRM Institute of Science and Technology  
-Email: rohansoni342ni@gmail.com
+
 
 ---
 
